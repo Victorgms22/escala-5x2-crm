@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Keep checkout destination, delay, product event metadata and the sole Meta Pixel ID in `src/lib/checkout-config.ts` so every purchase control stays consistent.
+- All purchase controls use `BuyButton` and `scheduleCheckout`; append every incoming query value without replacing destination values, then navigate in the same tab after the tracking delay.
+- Meta tracking uses `src/lib/meta-pixel.ts` only; validate the configured ID and advertising permission before loading or sending, and never emit Purchase because Cakto owns the completed payment.
+- Use the skill-provided per-purpose consent module and early defaults; mount the regional choices in the root shell so opt-out controls cover every page, including errors.
+- Keep the illustrative schedule display separate from actual platform screenshots; uploaded testimonial media is served through asset pointers.
+- Internal links preserve search state; the router treats query values as opaque strings and repeated keys, not JSON, to avoid corrupting campaign parameters during navigation.
