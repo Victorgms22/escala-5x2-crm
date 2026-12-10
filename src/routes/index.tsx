@@ -21,16 +21,17 @@ import testimonials from "../assets/depoimentos.png.asset.json";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Escala 5x2 Pronta | Organize sua equipe" },
+      { title: "Escala 5x2 – App Gerador de Escala de Folgas | R$ 27,90" },
       {
         name: "description",
         content:
-          "Crie sua escala 5x2 de forma simples e rápida. Conheça a solução para organizar os horários da sua equipe por R$ 27,90.",
+          "App que monta a escala de folgas 5x2 da sua equipe: 2 folgas por funcionário, aviso se faltar gente e envio pelo WhatsApp. Pagamento único de R$ 27,90.",
       },
-      { property: "og:title", content: "Escala 5x2 Pronta" },
+      { property: "og:title", content: "Escala 5x2 – App Gerador de Escala de Folgas | R$ 27,90" },
       {
         property: "og:description",
-        content: "Mais organização para sua equipe. Mais tranquilidade para você.",
+        content:
+          "App que monta a escala de folgas 5x2 da sua equipe: 2 folgas por funcionário, aviso se faltar gente e envio pelo WhatsApp. Pagamento único de R$ 27,90.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -41,57 +42,59 @@ export const Route = createFileRoute("/")({
 const features = [
   {
     icon: CalendarDays,
-    title: "Escalas organizadas",
-    text: "Veja os dias de trabalho e as folgas em um só lugar.",
+    title: "Folgas automáticas",
+    text: "2 folgas por funcionário, sem fazer conta na mão.",
   },
   {
     icon: UsersRound,
-    title: "Sua equipe em sintonia",
-    text: "Organize os colaboradores e facilite a rotina da equipe.",
+    title: "Aviso de falta de gente",
+    text: "O app avisa na hora quando algum dia fica descoberto.",
   },
   {
     icon: Clock3,
-    title: "Horários sob controle",
-    text: "Tenha uma visão clara dos horários de cada colaborador.",
+    title: "Rodízio justo de fim de semana",
+    text: "Sábados e domingos divididos de forma justa na equipe.",
   },
   {
     icon: LayoutDashboard,
-    title: "Uma visão mais simples",
-    text: "Consulte as informações em um painel organizado e intuitivo.",
+    title: "Refazer com 1 toque",
+    text: "Mudou alguém? Refaça a escala inteira com um toque.",
   },
   {
     icon: Settings2,
-    title: "Do seu jeito",
-    text: "Configure a organização da escala de acordo com sua equipe.",
+    title: "PDF e WhatsApp",
+    text: "Imprima em PDF ou envie a folga de cada pessoa pelo WhatsApp.",
   },
   {
     icon: FileText,
-    title: "Tudo fácil de consultar",
-    text: "Visualize suas escalas e acompanhe o planejamento.",
+    title: "Com a cara da sua empresa",
+    text: "Use o nome, a logo e a cor da sua empresa. Funciona no celular e no computador.",
   },
 ];
 const steps = [
-  { title: "Acesse a plataforma", text: "Entre no ambiente de gerenciamento." },
-  { title: "Configure sua escala", text: "Defina os dias e os horários de trabalho." },
-  { title: "Organize sua equipe", text: "Configure os colaboradores e seus horários." },
-  { title: "Consulte sua escala", text: "Visualize o planejamento organizado." },
+  { title: "Cadastre sua equipe", text: "Coloque o nome de cada funcionário." },
+  { title: "O app monta a escala", text: "Com 2 folgas por pessoa e rodízio de fim de semana." },
+  { title: "Confira os avisos", text: "Se algum dia ficar com pouca gente, você vê na hora." },
+  { title: "Imprima ou envie", text: "Gere o PDF ou mande a folga de cada um pelo WhatsApp." },
 ];
 const questions = [
   [
-    "O que é a Escala 5x2 Pronta?",
-    "É uma solução digital para auxiliar na organização das escalas de trabalho, dos horários e da equipe.",
+    "O que é o app?",
+    "App que monta a escala de folgas 5x2 da sua equipe, com 2 folgas por funcionário, aviso de falta de gente e rodízio de fim de semana.",
   ],
   [
-    "Como funciona o acesso?",
-    "Confira as condições de acesso e de entrega apresentadas no checkout da Cakto antes de concluir a compra.",
+    "Como recebo o acesso?",
+    "Depois que o pagamento é confirmado, o acesso é liberado pela Cakto. Os detalhes aparecem no checkout.",
+  ],
+  ["Funciona no celular?", "Sim, funciona no celular e no computador."],
+  ["Preciso pagar mensalidade?", "Não. O pagamento é único."],
+  [
+    "Como pago?",
+    "Clique em qualquer botão de compra. Você abre o checkout da Cakto na mesma aba e escolhe a forma de pagamento.",
   ],
   [
     "O que significa uma escala 5x2?",
     "É uma organização com cinco dias de trabalho e dois dias de folga. A distribuição deve respeitar as regras aplicáveis à sua equipe.",
-  ],
-  [
-    "Como realizar a compra?",
-    "Clique em qualquer botão de compra. Você será direcionado ao checkout da Cakto, na mesma aba, para consultar as condições e concluir o pagamento.",
   ],
 ];
 function SchedulePreview() {
@@ -216,27 +219,27 @@ function Index() {
         <div className="container hero-grid">
           <div className="hero-copy">
             <div className="hero-eyebrow">
-              <span /> GESTÃO DE ESCALAS, SEM COMPLICAÇÃO
+              <span /> A ESCALA 5X2 COMEÇA A VALER EM 16/12
             </div>
             <h1>
-              Crie sua escala 5x2 de forma <em>simples e rápida.</em>
+              Monte a escala de folgas da sua equipe <em>sem planilha e sem dor de cabeça.</em>
             </h1>
             <p>
-              Organize os horários da sua equipe e facilite a criação das escalas de trabalho. Menos
-              complicação, mais tempo para o que importa.
+              O app monta sozinho a escala 5x2: 2 folgas por funcionário, aviso se faltar gente em
+              algum dia e rodízio justo de fim de semana. Pagamento único de R$ 27,90.
             </p>
             <div className="hero-actions">
-              <BuyButton>Começar agora</BuyButton>
+              <BuyButton>Quero montar minha escala</BuyButton>
               <Link search={true} to="/" hash="como-funciona" className="secondary-button">
-                Conhecer a plataforma <ChevronRight size={17} />
+                Ver como funciona <ChevronRight size={17} />
               </Link>
             </div>
             <div className="hero-checks">
               <span>
-                <Check size={15} /> Fácil de organizar
+                <Check size={15} /> Pagamento único
               </span>
               <span>
-                <Check size={15} /> Visão clara da equipe
+                <Check size={15} /> Funciona no celular e no computador
               </span>
             </div>
           </div>
@@ -248,22 +251,22 @@ function Index() {
           <div>
             <CalendarDays />
             <span>
-              <strong>Planejamento simplificado</strong>
-              <small>Trabalho e folgas bem definidos</small>
+              <strong>2 folgas por funcionário</strong>
+              <small>Escala 5x2 montada automaticamente</small>
             </span>
           </div>
           <div>
             <UsersRound />
             <span>
-              <strong>Equipe organizada</strong>
-              <small>Cada pessoa no seu horário</small>
+              <strong>Aviso na hora</strong>
+              <small>Se faltar gente em algum dia, o app avisa</small>
             </span>
           </div>
           <div>
             <Clock3 />
             <span>
-              <strong>Mais praticidade na rotina</strong>
-              <small>Informações fáceis de consultar</small>
+              <strong>Refaça com 1 toque</strong>
+              <small>Mudou alguma coisa? Refaça a escala inteira</small>
             </span>
           </div>
         </div>
@@ -335,6 +338,19 @@ function Index() {
           />
         </div>
       </section>
+      <section className="section">
+        <div className="container">
+          <div className="section-heading">
+            <h2>O que muda com a escala 5x2</h2>
+            <p>
+              A partir de 16/12, a nova regra prevê 2 dias de descanso por semana, com 1 deles
+              preferencialmente no domingo, e jornada de até 42 horas semanais. Quem monta escala de
+              equipe precisa se organizar. Informação geral com base na Emenda Constitucional
+              141/2026; não substitui orientação jurídica ou contábil.
+            </p>
+          </div>
+        </div>
+      </section>
       <section className="pricing-section" id="planos">
         <div className="container pricing-grid">
           <div className="pricing-copy">
@@ -359,32 +375,35 @@ function Index() {
             </div>
           </div>
           <div className="price-card">
-            <span className="plan-label">ESCALA 5X2 PRONTA</span>
+            <span className="plan-label">ESCALA 5X2 – APP GERADOR DE ESCALA DE FOLGAS</span>
             <h3>
-              Seu próximo passo para
+              Monte a escala da sua
               <br />
-              uma rotina organizada.
+              equipe hoje.
             </h3>
             <div className="price">
               <span>R$</span> 27<small>,90</small>
             </div>
-            <p className="price-caption">Condições de acesso disponíveis no checkout.</p>
+            <p className="price-caption">
+              Pagamento único. Valor final confirmado no checkout da Cakto.
+            </p>
             <div className="price-divider" />
             <ul>
               {[
-                "Acesso à plataforma",
-                "Organização de escalas 5x2",
-                "Gerenciamento de equipe e horários",
-                "Interface de visualização das escalas",
+                "Escala 5x2 montada automaticamente",
+                "Aviso quando faltar gente",
+                "PDF e envio pelo WhatsApp",
+                "Seu nome, logo e cor",
+                "Funciona no celular e no computador",
               ].map((feature) => (
                 <li key={feature}>
                   <Check size={18} /> {feature}
                 </li>
               ))}
             </ul>
-            <BuyButton>Quero começar agora</BuyButton>
+            <BuyButton>Quero minha escala agora</BuyButton>
             <div className="secure-line">
-              <LockKeyhole size={13} /> Você será direcionado à Cakto
+              <LockKeyhole size={13} /> Você será direcionado ao checkout da Cakto
             </div>
           </div>
         </div>
@@ -420,10 +439,10 @@ function Index() {
       <section className="final-cta">
         <div className="container">
           <div>
-            <h2>Pronto para simplificar sua escala?</h2>
-            <p>Dê o primeiro passo para uma equipe mais organizada.</p>
+            <h2>Pronto para montar a escala da sua equipe?</h2>
+            <p>Pagamento único de R$ 27,90.</p>
           </div>
-          <BuyButton>Começar agora</BuyButton>
+          <BuyButton>Quero minha escala agora</BuyButton>
         </div>
       </section>
     </main>

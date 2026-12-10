@@ -6,3 +6,5 @@
 - [ ] Ativação e recebimento real do pixel: aguardando ID verdadeiro.
 
 - [ ] Confirmar identificação/contato do vendedor e condições de acesso: aguardando informações do proprietário. O painel exibido é ilustrativo.
+
+- [x] Atualizar textos da página inicial e título/descrição, preservando visual, depoimentos e lógica; nova seção informativa e página conferidas no navegador.
